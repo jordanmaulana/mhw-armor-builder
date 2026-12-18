@@ -46,8 +46,9 @@ export function levelLines(skill: Skill): Skill["levels"] {
 
 // "(Blast 450) · Affinity +10% · Defense +20 · Critical Status": what a weapon is, on the line
 // where armor says its skills. The parentheses are the game's own for an element that stays
-// hidden without Free Elem/Ammo Up. Affinity is always there, so the line is never empty.
-export function describeWeapon(weapon: Weapon): string {
+// hidden without Free Elem/Ammo Up. Affinity is always there, so the line is never empty. A
+// Wilds weapon's skills, which count, end the line as armor's do: "Attack Boost +2".
+export function describeWeapon(weapon: Weapon, skills?: Map<string, Skill>): string {
   const elements = weapon.elements.map(({ type, damage }) => {
     const element = `${type[0].toUpperCase()}${type.slice(1)} ${damage}`;
     return weapon.element_hidden ? `(${element})` : element;
@@ -59,6 +60,7 @@ export function describeWeapon(weapon: Weapon): string {
     // ponytail: a name and no more. It is a skill, a set bonus or a set-bonus skill, and the
     // totals below count none of them for a weapon
     weapon.skill,
+    skills && weapon.skills?.length ? describeSkills(weapon.skills, skills) : "",
   ]
     .filter(Boolean)
     .join(" · ");
@@ -80,7 +82,10 @@ export function computeTotals(build: Build, catalog: Catalog): Totals {
     defense += armor.defense;
     for (const element of ELEMENTS) resistances[element] += armor[`${element}_res`];
     grant(armor.skills);
-    if (armor.set_bonus) worn.set(armor.set_bonus, (worn.get(armor.set_bonus) ?? 0) + 1);
+    // Wilds pieces count toward a group skill as well as a set bonus
+    for (const id of [armor.set_bonus, armor.group_skill]) {
+      if (id) worn.set(id, (worn.get(id) ?? 0) + 1);
+    }
     for (const id of piece.decoIds) grant(id ? catalog.decorations.get(id)?.skills : undefined);
   }
   grant(build.charmId ? catalog.charms.get(build.charmId)?.skills : undefined);
@@ -89,6 +94,7 @@ export function computeTotals(build: Build, catalog: Catalog): Totals {
   const weapon = held && catalog.weapons.get(held.weaponId);
   if (held && weapon) {
     defense += weapon.defense;
+    grant(weapon.skills); // Wilds: a weapon's skills count. World's has none here
     for (const id of held.decoIds) grant(id ? catalog.decorations.get(id)?.skills : undefined);
   }
 
@@ -109,7 +115,15 @@ export function computeTotals(build: Build, catalog: Catalog): Totals {
   // level each, however many bonuses grant it (Critical Element from Rathalos Power and Rathalos
   // Mastery), with the first bonus's effect.
   const granted = new Map<string, { effect: string; icon: string }>();
+  // A Wilds bonus is a skill of its own, of as many levels as the tiers reached: Gore Magala's
+  // Tyranny 2 is its second tier. Skill id -> level.
+  const reached = new Map<string, number>();
   for (const { bonus, tiers } of setBonuses) {
+    if (bonus.skill) {
+      const level = tiers.filter((tier) => tier.active).length;
+      if (level > 0) reached.set(bonus.skill, Math.max(level, reached.get(bonus.skill) ?? 0));
+      continue;
+    }
     for (const tier of tiers) {
       if (tier.active && !granted.has(tier.skill)) {
         granted.set(tier.skill, { effect: tier.effect, icon: bonus.icon_url });
@@ -136,6 +150,7 @@ export function computeTotals(build: Build, catalog: Catalog): Totals {
   }
 
   const skills: SkillTotal[] = [];
+  for (const id of reached.keys()) if (!points.has(id)) points.set(id, 0);
   for (const [id, total] of points) {
     const stored = catalog.skills.get(id);
     if (!stored) continue;
@@ -145,15 +160,23 @@ export function computeTotals(build: Build, catalog: Catalog): Totals {
     const from = granted.get(skill.name);
     granted.delete(skill.name);
     const gear = Math.min(total, cap);
-    const bonus = from ? Math.min(1, cap - gear) : 0;
+    const added = (from ? 1 : 0) + (reached.get(id) ?? 0);
+    const bonus = Math.min(added, cap - gear);
     skills.push({
       skill: from ? fill(skill, from) : skill,
-      points: total + (from ? 1 : 0),
+      points: total + added,
       level: gear + bonus,
       bonus,
     });
   }
-  skills.sort((a, b) => b.level - a.level || a.skill.name.localeCompare(b.skill.name));
+  // what only a bonus grants (a Wilds set bonus with no gear behind it) after the gear's
+  const bonusOnly = (total: SkillTotal) => (total.level === total.bonus ? 1 : 0);
+  skills.sort(
+    (a, b) =>
+      bonusOnly(a) - bonusOnly(b) ||
+      b.level - a.level ||
+      a.skill.name.localeCompare(b.skill.name),
+  );
 
   // What only a set bonus grants comes after the gear's skills. Most of it (Great Luck, Master's
   // Touch) is in no catalog, and is made up here as a skill of one level.

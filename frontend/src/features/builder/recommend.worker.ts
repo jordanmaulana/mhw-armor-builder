@@ -3,6 +3,7 @@
 import { narrow } from "./hunts.ts";
 import { recommend, type Locked } from "./recommend.ts";
 import type { Build, Catalog, GrantedSkill } from "./types.ts";
+import { recommendWilds } from "./wilds-search.ts";
 
 export interface Query {
   wanted: GrantedSkill[];
@@ -34,7 +35,13 @@ self.onmessage = ({ data }: MessageEvent<Message>) => {
   const pool = narrow(catalog, unslain, keep);
   const reply: Reply = {
     id: data.id,
-    sets: recommend(wanted, pool, 10, weaponId, locked),
+    sets: (catalog.game === "wilds" ? recommendWilds : recommend)(
+      wanted,
+      pool,
+      10,
+      weaponId,
+      locked,
+    ),
     leftOut: catalog.armors.size - pool.armors.size,
   };
   self.postMessage(reply);
