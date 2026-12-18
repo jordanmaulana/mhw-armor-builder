@@ -18,5 +18,7 @@ class Command(BaseCommand):
             "load_weapons",
             "load_monsters",
             "load_sets",
+            # Monster Hunter Wilds: its own tables, linked to none of the above
+            "load_wilds",
         ):
             call_command(command, stdout=self.stdout, stderr=self.stderr)

@@ -1,0 +1,2456 @@
+[
+ {
+  "name": "Convert Water Resistance",
+  "kind": "weapon",
+  "description": "Increases your weapon's elemental attack proportional to your water resistance.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Attack Boost",
+  "kind": "weapon",
+  "description": "Increases attack power.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +3"
+   },
+   {
+    "level": 2,
+    "effect": "Attack +5"
+   },
+   {
+    "level": 3,
+    "effect": "Attack +7"
+   },
+   {
+    "level": 4,
+    "effect": "Attack +2% Bonus: +8"
+   },
+   {
+    "level": 5,
+    "effect": "Attack +4% Bonus: +9"
+   }
+  ]
+ },
+ {
+  "name": "Resentment",
+  "kind": "armor",
+  "description": "Increases attack when you have recoverable damage (the red portion of your Health Gauge).",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +5 while active."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +10 while active."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +15 while active."
+   },
+   {
+    "level": 4,
+    "effect": "Attack +20 while active."
+   },
+   {
+    "level": 5,
+    "effect": "Attack +25 while active."
+   }
+  ]
+ },
+ {
+  "name": "Adrenaline Rush",
+  "kind": "armor",
+  "description": "Temporarily increases attack power after executing a perfectly-timed evade just as a monster attacks.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +10 while active."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +15 while active."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +20 while active."
+   },
+   {
+    "level": 4,
+    "effect": "Attack +25 while active."
+   },
+   {
+    "level": 5,
+    "effect": "Attack +30 while active."
+   }
+  ]
+ },
+ {
+  "name": "Offensive Guard",
+  "kind": "weapon",
+  "description": "Temporarily increases attack power after executing a perfectly-timed guard.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +5% while active."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +10% while active."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +15% while active."
+   }
+  ]
+ },
+ {
+  "name": "Shattering Reflection",
+  "kind": "weapon",
+  "description": "Level 3 charged slashes deal area-of-effect damage upon hitting the ground.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Peak Performance",
+  "kind": "armor",
+  "description": "Increases attack when your health is full.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +3 while active."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +6 while active."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +10 while active."
+   },
+   {
+    "level": 4,
+    "effect": "Attack +15 while active."
+   },
+   {
+    "level": 5,
+    "effect": "Attack +20 while active."
+   }
+  ]
+ },
+ {
+  "name": "Counterstrike",
+  "kind": "armor",
+  "description": "Temporarily increases attack power after being knocked back.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +10 while active."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +15 while active. Moderately extends effect time."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +25 while active. Extends effect time."
+   }
+  ]
+ },
+ {
+  "name": "Critical Boost",
+  "kind": "weapon",
+  "description": "Increases the damage of critical hits.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Increases damage dealt by critical hits to 28%."
+   },
+   {
+    "level": 2,
+    "effect": "Increases damage dealt by critical hits to 31%."
+   },
+   {
+    "level": 3,
+    "effect": "Increases damage dealt by critical hits to 34%."
+   },
+   {
+    "level": 4,
+    "effect": "Increases damage dealt by critical hits to 37%."
+   },
+   {
+    "level": 5,
+    "effect": "Increases damage dealt by critical hits to 40%."
+   }
+  ]
+ },
+ {
+  "name": "Critical Eye",
+  "kind": "weapon",
+  "description": "Increases affinity.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Affinity +4%"
+   },
+   {
+    "level": 2,
+    "effect": "Affinity +8%"
+   },
+   {
+    "level": 3,
+    "effect": "Affinity +12%"
+   },
+   {
+    "level": 4,
+    "effect": "Affinity +16%"
+   },
+   {
+    "level": 5,
+    "effect": "Affinity +20%"
+   }
+  ]
+ },
+ {
+  "name": "Critical Draw",
+  "kind": "weapon",
+  "description": "Increases affinity when performing draw attacks. (Not effective while riding.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Affinity +50%"
+   },
+   {
+    "level": 2,
+    "effect": "Affinity +75%"
+   },
+   {
+    "level": 3,
+    "effect": "Affinity +100%"
+   }
+  ]
+ },
+ {
+  "name": "Weakness Exploit",
+  "kind": "armor",
+  "description": "Increases the affinity of attacks that exploit a monster's weak points and wounds.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attacks that hit weak points gain affinity +5%, with an extra 3% on wounds."
+   },
+   {
+    "level": 2,
+    "effect": "Attacks that hit weak points gain affinity +10%, with an extra 5% on wounds."
+   },
+   {
+    "level": 3,
+    "effect": "Attacks that hit weak points gain affinity +15%, with an extra 10% on wounds."
+   },
+   {
+    "level": 4,
+    "effect": "Attacks that hit weak points have 20% increased affinity, with an extra 15% on wounds."
+   },
+   {
+    "level": 5,
+    "effect": "Attacks that hit weak points have 30% increased affinity, with an extra 20% on wounds."
+   }
+  ]
+ },
+ {
+  "name": "Maximum Might",
+  "kind": "armor",
+  "description": "Increases affinity if stamina is kept full for a period of time.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Affinity +10% while active"
+   },
+   {
+    "level": 2,
+    "effect": "Affinity +20% while active"
+   },
+   {
+    "level": 3,
+    "effect": "Affinity +30% while active"
+   }
+  ]
+ },
+ {
+  "name": "Fire Attack",
+  "kind": "decoration",
+  "description": "Increases fire element attack power. (Elemental attack power has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Fire attack +40"
+   },
+   {
+    "level": 2,
+    "effect": "Fire attack +10% Bonus: +50"
+   },
+   {
+    "level": 3,
+    "effect": "Fire attack +20% Bonus: +60"
+   }
+  ]
+ },
+ {
+  "name": "Water Attack",
+  "kind": "decoration",
+  "description": "Increases water element attack power. (Elemental attack power has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Water attack +40"
+   },
+   {
+    "level": 2,
+    "effect": "Water attack +10% Bonus: +50"
+   },
+   {
+    "level": 3,
+    "effect": "Water attack +20% Bonus: +60"
+   }
+  ]
+ },
+ {
+  "name": "Thunder Attack",
+  "kind": "decoration",
+  "description": "Increases thunder element attack power. (Elemental attack power has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Thunder attack +40"
+   },
+   {
+    "level": 2,
+    "effect": "Thunder attack +10% Bonus: +50"
+   },
+   {
+    "level": 3,
+    "effect": "Thunder attack +20% Bonus: +60"
+   }
+  ]
+ },
+ {
+  "name": "Ice Attack",
+  "kind": "decoration",
+  "description": "Increases ice element attack power. (Elemental attack power has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Ice attack +40"
+   },
+   {
+    "level": 2,
+    "effect": "Ice attack +10% Bonus: +50"
+   },
+   {
+    "level": 3,
+    "effect": "Ice attack +20% Bonus: +60"
+   }
+  ]
+ },
+ {
+  "name": "Dragon Attack",
+  "kind": "decoration",
+  "description": "Increases dragon element attack power. (Elemental attack power has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Dragon attack +40"
+   },
+   {
+    "level": 2,
+    "effect": "Dragon attack +10% Bonus: +50"
+   },
+   {
+    "level": 3,
+    "effect": "Dragon attack +20% Bonus: +60"
+   }
+  ]
+ },
+ {
+  "name": "Poison Attack",
+  "kind": "decoration",
+  "description": "Increases the rate of poison buildup. (Poison buildup has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Poison buildup +5% Bonus: +10"
+   },
+   {
+    "level": 2,
+    "effect": "Poison buildup +10% Bonus: +20"
+   },
+   {
+    "level": 3,
+    "effect": "Poison buildup +20% Bonus: +50"
+   }
+  ]
+ },
+ {
+  "name": "Paralysis Attack",
+  "kind": "decoration",
+  "description": "Increases the rate of paralysis buildup. (Paralysis buildup has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Paralysis buildup +5% Bonus: +10"
+   },
+   {
+    "level": 2,
+    "effect": "Paralysis buildup +10% Bonus: +20"
+   },
+   {
+    "level": 3,
+    "effect": "Paralysis buildup +20% Bonus: +50"
+   }
+  ]
+ },
+ {
+  "name": "Sleep Attack",
+  "kind": "decoration",
+  "description": "Increases the rate of sleep buildup. (Sleep buildup has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Sleep buildup +5% Bonus: +10"
+   },
+   {
+    "level": 2,
+    "effect": "Sleep buildup +10% Bonus: +20"
+   },
+   {
+    "level": 3,
+    "effect": "Sleep buildup +20% Bonus: +50"
+   }
+  ]
+ },
+ {
+  "name": "Blast Attack",
+  "kind": "decoration",
+  "description": "Increases the rate of blast buildup. (Blast buildup has a maximum limit.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Blast buildup +5% Bonus: +10"
+   },
+   {
+    "level": 2,
+    "effect": "Blast buildup +10% Bonus: +20"
+   },
+   {
+    "level": 3,
+    "effect": "Blast buildup +20% Bonus: +50"
+   }
+  ]
+ },
+ {
+  "name": "Critical Element",
+  "kind": "weapon",
+  "description": "Increases elemental damage (fire, water, thunder, ice, dragon) when landing critical hits.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases elemental damage while active."
+   },
+   {
+    "level": 2,
+    "effect": "Increases elemental damage while active."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases elemental damage while active."
+   }
+  ]
+ },
+ {
+  "name": "Critical Status",
+  "kind": "weapon",
+  "description": "Increases abnormal status effects (paralysis, poison, sleep, blast) when landing critical hits.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases abnormal status effects when landing critical hits."
+   },
+   {
+    "level": 2,
+    "effect": "Increases abnormal status effects when landing critical hits."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases abnormal status effects when landing critical hits."
+   }
+  ]
+ },
+ {
+  "name": "Charge Master",
+  "kind": "weapon",
+  "description": "Increases element power and status buildup for charged attacks.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases elemental damage and status buildup for charged attacks."
+   },
+   {
+    "level": 2,
+    "effect": "Increases elemental damage and status buildup for charged attacks."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases elemental damage and status buildup for charged attacks."
+   }
+  ]
+ },
+ {
+  "name": "Convert Element",
+  "kind": "armor",
+  "description": "After taking elemental damage, temporarily grants you dragon element effects. (Cooldown after effect ends.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "While active, deals extra dragon damage after dealing enough elemental damage. Slightly increases dragon attack."
+   },
+   {
+    "level": 2,
+    "effect": "Increases additional dragon damage and increases dragon attack."
+   },
+   {
+    "level": 3,
+    "effect": "Further increases additional dragon damage and greatly increases dragon attack"
+   }
+  ]
+ },
+ {
+  "name": "Handicraft",
+  "kind": "decoration",
+  "description": "Extends the weapon sharpness gauge. However, it will not increase the gauge past its maximum.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Weapon sharpness +10"
+   },
+   {
+    "level": 2,
+    "effect": "Weapon sharpness +20"
+   },
+   {
+    "level": 3,
+    "effect": "Weapon sharpness +30"
+   },
+   {
+    "level": 4,
+    "effect": "Weapon sharpness +40"
+   },
+   {
+    "level": 5,
+    "effect": "Weapon sharpness +50"
+   }
+  ]
+ },
+ {
+  "name": "Razor Sharp",
+  "kind": "decoration",
+  "description": "Prevents your weapon from losing sharpness.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Grants a 10% chance of no sharpness loss."
+   },
+   {
+    "level": 2,
+    "effect": "Grants a 25% chance of no sharpness loss."
+   },
+   {
+    "level": 3,
+    "effect": "Grants a 50% chance of no sharpness loss."
+   }
+  ]
+ },
+ {
+  "name": "Protective Polish",
+  "kind": "weapon",
+  "description": "Weapon sharpness does not decrease for a set time after sharpening.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Grants no sharpness loss for 30 seconds after activation."
+   },
+   {
+    "level": 2,
+    "effect": "Grants no sharpness loss for 60 seconds after activation."
+   },
+   {
+    "level": 3,
+    "effect": "Grants no sharpness loss for 90 seconds after activation."
+   }
+  ]
+ },
+ {
+  "name": "Mind's Eye",
+  "kind": "decoration",
+  "description": "Your attacks are deflected less and deal more damage to hard targets.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "50% chance of your attacks not being deflected, +10% damage to hard targets."
+   },
+   {
+    "level": 2,
+    "effect": "100% chance of your attacks not being deflected, +15% damage to hard targets."
+   },
+   {
+    "level": 3,
+    "effect": "100% chance of your attacks not being deflected, +30% damage to hard targets."
+   }
+  ]
+ },
+ {
+  "name": "Master's Touch",
+  "kind": "weapon",
+  "description": "Prevents your weapon from losing sharpness during critical hits.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Grants an 80% chance of no sharpness loss while active."
+   }
+  ]
+ },
+ {
+  "name": "Bludgeoner",
+  "kind": "decoration",
+  "description": "Increases attack power when your weapon sharpness is low.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "5% attack power when your sharpness gauge is yellow or lower."
+   },
+   {
+    "level": 2,
+    "effect": "10% attack power when your sharpness gauge is yellow or lower."
+   },
+   {
+    "level": 3,
+    "effect": "10% attack power when your sharpness gauge is green or lower."
+   }
+  ]
+ },
+ {
+  "name": "Normal Shots",
+  "kind": "decoration",
+  "description": "Increases the attack power of Normal Ammo, normal arrows, and Flying Swallow Shot.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases the power of specified ammo and arrows."
+   }
+  ]
+ },
+ {
+  "name": "Piercing Shots",
+  "kind": "decoration",
+  "description": "Increases the attack of the bowgun's Pierce Ammo, and the bow's Dragon Piercer and Thousand Dragons.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases the power of specified ammo and arrows."
+   }
+  ]
+ },
+ {
+  "name": "Spread-Power Shots",
+  "kind": "decoration",
+  "description": "Increases the attack of the bowgun's Spread Ammo and the bow's Power Shots and Quick Shots.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases the power of specified ammo and arrows."
+   }
+  ]
+ },
+ {
+  "name": "Ballistics",
+  "kind": "weapon",
+  "description": "Extends the range in which ammo and arrows have maximum power.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly extends range."
+   },
+   {
+    "level": 2,
+    "effect": "Extends range."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly extends range."
+   }
+  ]
+ },
+ {
+  "name": "Rapid Fire Up",
+  "kind": "decoration",
+  "description": "Improves light bowgun rapid fire.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Rapid fire damage +5%"
+   }
+  ]
+ },
+ {
+  "name": "Special Ammo Boost",
+  "kind": "weapon",
+  "description": "Increases the power of the bowgun's special ammo, and the bow's Dragon Piercer, Thousand Dragons, and Tracer.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Moderately increases the power of specified ammo and arrows."
+   },
+   {
+    "level": 2,
+    "effect": "Increases the power of specified ammo and arrows."
+   }
+  ]
+ },
+ {
+  "name": "Poison Functionality",
+  "kind": "decoration",
+  "description": "Allows you to apply poison coatings.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Lets you use poison coatings."
+   }
+  ]
+ },
+ {
+  "name": "Para Functionality",
+  "kind": "decoration",
+  "description": "Allows you to apply paralysis coatings.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Lets you use paralysis coatings."
+   }
+  ]
+ },
+ {
+  "name": "Sleep Functionality",
+  "kind": "decoration",
+  "description": "Allows you to apply sleep coatings.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Lets you use sleep coatings."
+   }
+  ]
+ },
+ {
+  "name": "Blast Functionality",
+  "kind": "decoration",
+  "description": "Allows you to apply blast coatings.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Lets you use blast coatings."
+   }
+  ]
+ },
+ {
+  "name": "Opening Shot",
+  "kind": "weapon",
+  "description": "Increases the bowgun's reload speed and increases the power of bullets when fully loaded.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Moderately increases bowgun reload speed and attack power of ammo when certain conditions are met."
+   },
+   {
+    "level": 2,
+    "effect": "Increases bowgun reload speed and attack power of ammo when certain conditions are met."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases bowgun reload speed and attack power of ammo when certain conditions are met."
+   }
+  ]
+ },
+ {
+  "name": "Tetrad Shot",
+  "kind": "weapon",
+  "description": "Increases affinity of bowgun ammo/ coatings from the fourth shot and attack of the fourth and sixth shots.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases the attack power and affinity of ammo after certain conditions are met."
+   },
+   {
+    "level": 2,
+    "effect": "Moderately increases attack power and affinity of ammo after certain conditions are met."
+   },
+   {
+    "level": 3,
+    "effect": "Increases the attack power and affinity of ammo after certain conditions are met."
+   }
+  ]
+ },
+ {
+  "name": "Evading Reload",
+  "kind": "weapon",
+  "description": "TBA",
+  "levels": []
+ },
+ {
+  "name": "Defense Boost",
+  "kind": "armor",
+  "description": "Increases defense. Also improves resistances at higher levels.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Defense +5"
+   },
+   {
+    "level": 2,
+    "effect": "Defense +10"
+   },
+   {
+    "level": 3,
+    "effect": "Defense +5% Bonus: +10"
+   },
+   {
+    "level": 4,
+    "effect": "Defense +5% Bonus: +20 All elemental resistances +3"
+   },
+   {
+    "level": 5,
+    "effect": "Defense +8% Bonus: +20 All elemental resistances +3"
+   },
+   {
+    "level": 6,
+    "effect": "Defense +8% Bonus: +35 All elemental resistances +5"
+   },
+   {
+    "level": 7,
+    "effect": "Defense +10% Bonus: +35 All elemental resistances +5"
+   }
+  ]
+ },
+ {
+  "name": "Divine Blessing",
+  "kind": "armor",
+  "description": "Has a predetermined chance of reducing the damage you take.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "While active, reduces damage taken by 15%."
+   },
+   {
+    "level": 2,
+    "effect": "While active, reduces damage taken by 30%."
+   },
+   {
+    "level": 3,
+    "effect": "While active, reduces damage taken by 50%."
+   }
+  ]
+ },
+ {
+  "name": "Fire Resistance",
+  "kind": "armor",
+  "description": "Increases fire resistance. Also improves defense at higher levels.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Fire resistance +6"
+   },
+   {
+    "level": 2,
+    "effect": "Fire resistance +12"
+   },
+   {
+    "level": 3,
+    "effect": "Fire resistance +20 Defense +10"
+   }
+  ]
+ },
+ {
+  "name": "Water Resistance",
+  "kind": "armor",
+  "description": "Increases water resistance. Also improves defense at higher levels.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Water resistance +6"
+   },
+   {
+    "level": 2,
+    "effect": "Water resistance +12"
+   },
+   {
+    "level": 3,
+    "effect": "Water resistance +20 Defense +10"
+   }
+  ]
+ },
+ {
+  "name": "Thunder Resistance",
+  "kind": "armor",
+  "description": "Increases thunder resistance. Also improves defense at higher levels.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Thunder resistance +6"
+   },
+   {
+    "level": 2,
+    "effect": "Thunder resistance +12"
+   },
+   {
+    "level": 3,
+    "effect": "Thunder resistance +20 Defense +10"
+   }
+  ]
+ },
+ {
+  "name": "Ice Resistance",
+  "kind": "armor",
+  "description": "Increases ice resistance. Also improves defense at higher levels.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Ice resistance +6"
+   },
+   {
+    "level": 2,
+    "effect": "Ice resistance +12"
+   },
+   {
+    "level": 3,
+    "effect": "Ice resistance +20 Defense +10"
+   }
+  ]
+ },
+ {
+  "name": "Dragon Resistance",
+  "kind": "armor",
+  "description": "Increases dragon resistance. Also improves defense at higher levels.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Dragon resistance +6"
+   },
+   {
+    "level": 2,
+    "effect": "Dragon resistance +12"
+   },
+   {
+    "level": 3,
+    "effect": "Dragon resistance +20 Defense +10"
+   }
+  ]
+ },
+ {
+  "name": "Poison Resistance",
+  "kind": "armor",
+  "description": "Reduces damage while poisoned.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces the number of times you take poison damage."
+   },
+   {
+    "level": 2,
+    "effect": "Greatly reduces the number of times you take poison damage."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents poison."
+   }
+  ]
+ },
+ {
+  "name": "Paralysis Resistance",
+  "kind": "armor",
+  "description": "Reduces the duration of paralysis.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces the duration of paralysis by 30%."
+   },
+   {
+    "level": 2,
+    "effect": "Reduces the duration of paralysis by 60%."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents paralysis."
+   }
+  ]
+ },
+ {
+  "name": "Sleep Resistance",
+  "kind": "armor",
+  "description": "Reduces the duration of sleep.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces the duration of sleep by 30%."
+   },
+   {
+    "level": 2,
+    "effect": "Reduces the duration of sleep by 60%."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents sleep."
+   }
+  ]
+ },
+ {
+  "name": "Iron Skin",
+  "kind": "armor",
+  "description": "Grants protection against defense down.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces the duration of defense down by 50%."
+   },
+   {
+    "level": 2,
+    "effect": "Reduces the duration of defense down by 75%."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents defense down."
+   }
+  ]
+ },
+ {
+  "name": "Blight Resistance",
+  "kind": "armor",
+  "description": "Grants protection against all elemental blights.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces the duration of all elemental blights by 50%."
+   },
+   {
+    "level": 2,
+    "effect": "Reduces the duration of all elemental blights by 75%."
+   },
+   {
+    "level": 3,
+    "effect": "Nullifies all elemental blights."
+   }
+  ]
+ },
+ {
+  "name": "Stun Resistance",
+  "kind": "armor",
+  "description": "Reduces the duration of stun.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces the duration of stun by 30%."
+   },
+   {
+    "level": 2,
+    "effect": "Reduces the duration of stun by 60%."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents stun."
+   }
+  ]
+ },
+ {
+  "name": "Bleeding Resistance",
+  "kind": "armor",
+  "description": "Grants protection against bleeding.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces damage while bleeding."
+   },
+   {
+    "level": 2,
+    "effect": "Greatly reduces damage while bleeding."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents bleeding."
+   }
+  ]
+ },
+ {
+  "name": "Bind Resistance",
+  "kind": "armor",
+  "description": "Grants protection against webbed status and frostblight.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Allows you to quickly recover from webbed status or frostblight."
+   },
+   {
+    "level": 2,
+    "effect": "Allows you to very quickly recover from webbed status or frostblight."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents webbed status and frostblight."
+   }
+  ]
+ },
+ {
+  "name": "Blast Resistance",
+  "kind": "armor",
+  "description": "Grants protection against blastblight.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Delays blastblight and reduces blast damage."
+   },
+   {
+    "level": 2,
+    "effect": "Greatly delays blastblight and greatly reduces blast damage."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents blastblight."
+   }
+  ]
+ },
+ {
+  "name": "Adaptability",
+  "kind": "armor",
+  "description": "Grants protection against environmental damage, such as from heat or cold.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Negates the effects of heat and cold."
+   },
+   {
+    "level": 2,
+    "effect": "Negates environmental damage."
+   }
+  ]
+ },
+ {
+  "name": "Recovery Up",
+  "kind": "armor",
+  "description": "Increases the amount recovered when restoring health.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases recovery."
+   },
+   {
+    "level": 2,
+    "effect": "Moderately increases recovery."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases recovery."
+   }
+  ]
+ },
+ {
+  "name": "Recovery Speed",
+  "kind": "armor",
+  "description": "Speeds healing of recoverable damage (the red portion of the Health Gauge).",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Doubles the speed at which you heal recoverable damage."
+   },
+   {
+    "level": 2,
+    "effect": "Triples the speed at which you heal recoverable damage."
+   },
+   {
+    "level": 3,
+    "effect": "Quadruples the speed at which you heal recoverable damage."
+   }
+  ]
+ },
+ {
+  "name": "Survival Expert",
+  "kind": "armor",
+  "description": "Extra health is recovered from environmental interactables.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Restores 50 health."
+   },
+   {
+    "level": 2,
+    "effect": "Restores 80 health."
+   },
+   {
+    "level": 3,
+    "effect": "Restores 100 health."
+   }
+  ]
+ },
+ {
+  "name": "Constitution",
+  "kind": "armor",
+  "description": "Reduces stamina depletion when evading, blocking, or doing certain other actions.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces fixed stamina depletion by 10%."
+   },
+   {
+    "level": 2,
+    "effect": "Reduces fixed stamina depletion by 20%."
+   },
+   {
+    "level": 3,
+    "effect": "Reduces fixed stamina depletion by 30%."
+   },
+   {
+    "level": 4,
+    "effect": "Reduces fixed stamina depletion by 40%."
+   },
+   {
+    "level": 5,
+    "effect": "Reduces fixed stamina depletion by 50%."
+   }
+  ]
+ },
+ {
+  "name": "Stamina Surge",
+  "kind": "armor",
+  "description": "Speeds up stamina recovery.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Stamina recovery speed +10%"
+   },
+   {
+    "level": 2,
+    "effect": "Stamina recovery speed +30%"
+   },
+   {
+    "level": 3,
+    "effect": "Stamina recovery speed +50%"
+   }
+  ]
+ },
+ {
+  "name": "Marathon Runner",
+  "kind": "armor",
+  "description": "Slows down stamina depletion for actions that continuously drain stamina (such as dashing).",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces continuous stamina depletion by 15%."
+   },
+   {
+    "level": 2,
+    "effect": "Reduces continuous stamina depletion by 30%."
+   },
+   {
+    "level": 3,
+    "effect": "Reduces continuous stamina depletion by 50%."
+   }
+  ]
+ },
+ {
+  "name": "Hunger Resistance",
+  "kind": "armor",
+  "description": "Reduces maximum stamina depletion over time.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Extends the time until your stamina cap reduces by 50%."
+   },
+   {
+    "level": 2,
+    "effect": "Extends the time until your stamina cap reduces by 100%."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents your stamina cap from decreasing."
+   }
+  ]
+ },
+ {
+  "name": "Agitator",
+  "kind": "armor",
+  "description": "Increases attack power and affinity when large monsters become enraged.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +4 and affinity +3% while active."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +8 and affinity +5% while active."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +12 and affinity +7% while active."
+   },
+   {
+    "level": 4,
+    "effect": "Attack +16 and affinity +10% while active."
+   },
+   {
+    "level": 5,
+    "effect": "Attack +20 and affinity +15% while active."
+   }
+  ]
+ },
+ {
+  "name": "Latent Power",
+  "kind": "armor",
+  "description": "Temporarily increases affinity and reduces stamina depletion when certain conditions are met.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "While active, affinity +10% and reduces stamina depletion by 30%."
+   },
+   {
+    "level": 2,
+    "effect": "While active, affinity +20% and reduces stamina depletion by 30%."
+   },
+   {
+    "level": 3,
+    "effect": "While active, affinity +30% and reduces stamina depletion by 50%."
+   },
+   {
+    "level": 4,
+    "effect": "While active, affinity +40% and reduces stamina depletion by 50%."
+   },
+   {
+    "level": 5,
+    "effect": "While active, affinity +50% and reduces stamina depletion by 50%."
+   }
+  ]
+ },
+ {
+  "name": "Burst",
+  "kind": "armor",
+  "description": "Continuously landing hits gradually increases attack and elemental attack. (Amount increased depends on weapon.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "On first hit, gain a small temporary attack and element boost, replaced by a larger boost after the fifth hit."
+   },
+   {
+    "level": 2,
+    "effect": "Hit 5 successive times for a moderate stat boost."
+   },
+   {
+    "level": 3,
+    "effect": "Hit 5 successive times for a bigger stat boost."
+   },
+   {
+    "level": 4,
+    "effect": "Hit 5 successive times for an even bigger stat boost."
+   },
+   {
+    "level": 5,
+    "effect": "Hit 5 successive times for a huge stat boost."
+   }
+  ]
+ },
+ {
+  "name": "Flayer",
+  "kind": "armor",
+  "description": "Makes it easier to inflict wounds. Upon inflicting enough damage, also deals additional non-elemental damage.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Makes it ever so slightly easier to inflict wounds. Also deals additional non-elemental damage."
+   },
+   {
+    "level": 2,
+    "effect": "Makes it moderately easier to inflict wounds. Also deals slightly more additional non-elemental damage."
+   },
+   {
+    "level": 3,
+    "effect": "Makes it easier to inflict wounds. Also deals moderately more additional non-elemental damage."
+   },
+   {
+    "level": 4,
+    "effect": "Makes it much easier to inflict wounds. Also deals more additional non-elemental damage."
+   },
+   {
+    "level": 5,
+    "effect": "Makes it significantly easier to inflict wounds. Also deals much more additional non-elemental damage."
+   }
+  ]
+ },
+ {
+  "name": "Heroics",
+  "kind": "armor",
+  "description": "Increases attack power and defense when health drops to 35% or lower.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Defense +50 while active."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +5% and defense +50 while active."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +5% and defense +100 while active."
+   },
+   {
+    "level": 4,
+    "effect": "Attack +10% and defense +100 while active."
+   },
+   {
+    "level": 5,
+    "effect": "Attack +30% and defense-increasing effects are negated while active."
+   }
+  ]
+ },
+ {
+  "name": "Palico Rally",
+  "kind": "armor",
+  "description": "Powers up Palicoes.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Increases Palico attack power and defense by 5%."
+   },
+   {
+    "level": 2,
+    "effect": "Increases Palico attack power and defense by 10%."
+   },
+   {
+    "level": 3,
+    "effect": "Increases Palico attack power and defense by 15%."
+   },
+   {
+    "level": 4,
+    "effect": "Increases Palico attack power and defense by 20%."
+   },
+   {
+    "level": 5,
+    "effect": "Increases Palico attack power and defense by 25%."
+   }
+  ]
+ },
+ {
+  "name": "Focus",
+  "kind": "weapon",
+  "description": "Increases the fill rate for weapons with gauges and the charge rate for weapons with charge attacks.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases gauge fill rate and reduces charge times by 5%."
+   },
+   {
+    "level": 2,
+    "effect": "Moderately increases gauge fill rate and reduces charge times by 10%."
+   },
+   {
+    "level": 3,
+    "effect": "Increases gauge fill rate and reduces charge times by 15%."
+   }
+  ]
+ },
+ {
+  "name": "Power Prolonger",
+  "kind": "weapon",
+  "description": "Allows long swords, dual blades, insect glaives, switch axes, and charge blades to stay powered up longer.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Moderately boosts the duration weapons are powered up."
+   },
+   {
+    "level": 2,
+    "effect": "Boosts the duration weapons are powered up."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly boosts the duration weapons are powered up."
+   }
+  ]
+ },
+ {
+  "name": "Punishing Draw",
+  "kind": "weapon",
+  "description": "Adds a stun effect to draw attacks and slightly increases attack power. (Not effective while riding.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Draw attacks deal a small amount of stun damage and gain attack +3."
+   },
+   {
+    "level": 2,
+    "effect": "Draw attacks deal a medium amount of stun damage and gain attack +5."
+   },
+   {
+    "level": 3,
+    "effect": "Draw attacks deal a large amount of stun damage and gain attack +7."
+   }
+  ]
+ },
+ {
+  "name": "Slugger",
+  "kind": "weapon",
+  "description": "Makes it easier to stun monsters.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Stun power +20%"
+   },
+   {
+    "level": 2,
+    "effect": "Stun power +30%"
+   },
+   {
+    "level": 3,
+    "effect": "Stun power +40%"
+   }
+  ]
+ },
+ {
+  "name": "Stamina Thief",
+  "kind": "weapon",
+  "description": "Increases certain attacks' ability to exhaust monsters.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Exhaust power +20%"
+   },
+   {
+    "level": 2,
+    "effect": "Exhaust power +30%"
+   },
+   {
+    "level": 3,
+    "effect": "Exhaust power +40%"
+   }
+  ]
+ },
+ {
+  "name": "Artillery",
+  "kind": "weapon",
+  "description": "Strengthens explosive attacks like shells, Wyvern's Fire, charge blade phial attacks, and Sticky Ammo.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Moderately increases each attack and Wyvern's Fire firing speed. Shelling fire attack +30."
+   },
+   {
+    "level": 2,
+    "effect": "Increases each attack and Wyvern's Fire firing speed. Shelling fire attack +60."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases each attack and Wyvern's Fire firing speed. Shelling fire attack +90."
+   }
+  ]
+ },
+ {
+  "name": "Rapid Morph",
+  "kind": "weapon",
+  "description": "Increases switch speed and power for switch axes and charge blades.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Speed +10%"
+   },
+   {
+    "level": 2,
+    "effect": "Speed +20% Morph attack damage +10%"
+   },
+   {
+    "level": 3,
+    "effect": "Speed +30% Morph attack damage +20%"
+   }
+  ]
+ },
+ {
+  "name": "Partbreaker",
+  "kind": "armor",
+  "description": "Makes it easier to break large monster parts, and increases damage dealt when destroying a wound with a Focus Strike.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Increases part damage and damage dealt when conditions are met by 10%."
+   },
+   {
+    "level": 2,
+    "effect": "Increases part damage and damage dealt when conditions are met by 20%."
+   },
+   {
+    "level": 3,
+    "effect": "Increases part damage and damage dealt when conditions are met by 30%."
+   }
+  ]
+ },
+ {
+  "name": "Foray",
+  "kind": "armor",
+  "description": "Increases attack power and affinity against large monsters affected by poison or paralysis.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +6 against large monsters affected by poison or paralysis."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +8 and affinity +5% against large monsters affected by poison or paralysis."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +10 and affinity +10% against large monsters affected by poison or paralysis."
+   },
+   {
+    "level": 4,
+    "effect": "Attack +12 and affinity +15% against large monsters affected by poison or paralysis."
+   },
+   {
+    "level": 5,
+    "effect": "Attack +15 and affinity +20% against large monsters affected by poison or paralysis."
+   }
+  ]
+ },
+ {
+  "name": "Coalescence",
+  "kind": "armor",
+  "description": "Temporarily increases elemental attack power and status effects after recovering from blights or abnormal status.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "When active, grants a slight increase to elemental damage and status buildup."
+   },
+   {
+    "level": 2,
+    "effect": "When active, grants an increase to elemental damage and status buildup."
+   },
+   {
+    "level": 3,
+    "effect": "When active, grants a large increase to elemental damage and status buildup."
+   }
+  ]
+ },
+ {
+  "name": "Ambush",
+  "kind": "armor",
+  "description": "Temporarily increases damage to large monsters with a successful Sneak Attack.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Attack +5% while active."
+   },
+   {
+    "level": 2,
+    "effect": "Attack +10% while active."
+   },
+   {
+    "level": 3,
+    "effect": "Attack +15% while active."
+   }
+  ]
+ },
+ {
+  "name": "Antivirus",
+  "kind": "armor",
+  "description": "Once infected, makes it easier to overcome the Frenzy and increases affinity if cured.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases recovery rate after contracting the Frenzy. Affinity +3% if cured."
+   },
+   {
+    "level": 2,
+    "effect": "Increases recovery rate after contracting the Frenzy. Affinity +6% if cured."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases recovery rate after contracting the Frenzy. Affinity +15% if cured."
+   }
+  ]
+ },
+ {
+  "name": "Elemental Absorption",
+  "kind": "armor",
+  "description": "After taking elemental damage, temporarily grants you element effects. (Cooldown after effect ends)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "While active, slightly increases elemental attack, and resistance to element taken at activation by 4."
+   },
+   {
+    "level": 2,
+    "effect": "While active, moderately increases elemental attack, and resistance to element taken at activation by 6."
+   },
+   {
+    "level": 3,
+    "effect": "While active, increases elemental attack, and resistance to element taken at activation by 8."
+   }
+  ]
+ },
+ {
+  "name": "Horn Maestro",
+  "kind": "weapon",
+  "description": "Increases the effect duration of hunting horn melodies. (Effect lost when you change weapons.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Extends Melody Effect duration and increases the chance of larger heals from healing melodies."
+   },
+   {
+    "level": 2,
+    "effect": "Greatly increases the effect duration of hunting horn melodies."
+   }
+  ]
+ },
+ {
+  "name": "Charge Up",
+  "kind": "weapon",
+  "description": "Increases your power to induce stun when you hit a monster with a hammer's charged attack.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Airborne",
+  "kind": "weapon",
+  "description": "Increases the damage caused by jumping attacks.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Jumping attack power +10%"
+   }
+  ]
+ },
+ {
+  "name": "Self-Improvement",
+  "kind": "decoration",
+  "description": "Attack and defense increase as time passes while on a quest. (The maximum is reached after 30 minutes.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Poison Duration Up",
+  "kind": "weapon",
+  "description": "Extends the duration of your poison's effect on monsters.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Extends the duration of your poison's effect by 20%."
+   }
+  ]
+ },
+ {
+  "name": "Guard",
+  "kind": "weapon",
+  "description": "Reduces knockbacks and stamina depletion when guarding.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly decreases the impact of attacks and reduces stamina depletion by 15%."
+   },
+   {
+    "level": 2,
+    "effect": "Decreases the impact of attacks and reduces stamina depletion by 30%."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly decreases the impact of attacks and reduces stamina depletion by 50%."
+   }
+  ]
+ },
+ {
+  "name": "Evade Window",
+  "kind": "armor",
+  "description": "Extends the invulnerability period when evading.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Very slightly increases invulnerability window."
+   },
+   {
+    "level": 2,
+    "effect": "Slightly increases invulnerability window."
+   },
+   {
+    "level": 3,
+    "effect": "Increases invulnerability window."
+   },
+   {
+    "level": 4,
+    "effect": "Greatly increases invulnerability window."
+   },
+   {
+    "level": 5,
+    "effect": "Massively increases invulnerability window."
+   }
+  ]
+ },
+ {
+  "name": "Evade Extender",
+  "kind": "armor",
+  "description": "Increases evade distance.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly extends evasion distance."
+   },
+   {
+    "level": 2,
+    "effect": "Extends evasion distance."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly extends evasion distance."
+   }
+  ]
+ },
+ {
+  "name": "Earplugs",
+  "kind": "armor",
+  "description": "Grants protection from large monsters' roars.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces the effects of weak monster roars."
+   },
+   {
+    "level": 2,
+    "effect": "Nullifies weak monster roars and reduces the effects of strong monster roars."
+   },
+   {
+    "level": 3,
+    "effect": "Nullifies weak and strong monster roars."
+   }
+  ]
+ },
+ {
+  "name": "Guard Up",
+  "kind": "weapon",
+  "description": "Allows you to guard against ordinarily unblockable attacks.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces damage taken by 30%."
+   },
+   {
+    "level": 2,
+    "effect": "Reduces damage taken by 50%."
+   },
+   {
+    "level": 3,
+    "effect": "Reduces damage taken by 80%."
+   }
+  ]
+ },
+ {
+  "name": "Quick Sheathe",
+  "kind": "armor",
+  "description": "Speeds up weapon sheathing.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Slightly increases sheathing speed."
+   },
+   {
+    "level": 2,
+    "effect": "Increases sheathing speed."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases sheathing speed."
+   }
+  ]
+ },
+ {
+  "name": "Windproof",
+  "kind": "armor",
+  "description": "Grants protection against wind pressure.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Negates minor wind pressure and halves the effects of major wind pressure."
+   },
+   {
+    "level": 2,
+    "effect": "Negates minor and major wind pressure and halves the effects of dragon wind pressure."
+   },
+   {
+    "level": 3,
+    "effect": "Negates all kinds of wind pressure."
+   }
+  ]
+ },
+ {
+  "name": "Tremor Resistance",
+  "kind": "armor",
+  "description": "Grants protection against ground tremors.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Nullifies very minor ground tremors and halves effects of minor ground tremors."
+   },
+   {
+    "level": 2,
+    "effect": "Nullifies up to minor ground tremors and greatly reduces the effects of major ground tremors."
+   },
+   {
+    "level": 3,
+    "effect": "Nullifies all ground tremors."
+   }
+  ]
+ },
+ {
+  "name": "Flinch Free",
+  "kind": "armor",
+  "description": "Prevents knockbacks and other reactions to small damage.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Prevents knockbacks."
+   },
+   {
+    "level": 2,
+    "effect": "Prevents knockbacks. Tripping is reduced to a knockback instead."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents knockbacks and tripping."
+   }
+  ]
+ },
+ {
+  "name": "Intimidator",
+  "kind": "armor",
+  "description": "Reduces the chance small monsters will attack after spotting you. (Has no effect on certain monsters.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Discourages monsters from engaging you even if you've been spotted."
+   },
+   {
+    "level": 2,
+    "effect": "Highly discourages monsters from engaging you even if you've been spotted."
+   },
+   {
+    "level": 3,
+    "effect": "Prevents monsters from engaging you even if you've been spotted."
+   }
+  ]
+ },
+ {
+  "name": "Speed Eating",
+  "kind": "armor",
+  "description": "Increases meat-eating and item-consumption speed.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Moderately increases eating speed."
+   },
+   {
+    "level": 2,
+    "effect": "Increases eating speed."
+   },
+   {
+    "level": 3,
+    "effect": "Greatly increases eating speed."
+   }
+  ]
+ },
+ {
+  "name": "Load Shells",
+  "kind": "weapon",
+  "description": "Improves reloading, and increases the gunlance's shell capacity and charge blade's phial capacity.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Increases shell and phial reloading speed."
+   },
+   {
+    "level": 2,
+    "effect": "Increases shell/phial reloading speed. Gunlance loading capacity +1. Charge blade charges 5 phials on yellow gauge."
+   }
+  ]
+ },
+ {
+  "name": "Aquatic-Oilsilt Mobility",
+  "kind": "armor",
+  "description": "Grants resistance against impairments to mobility while in water, oilsilt, or streams.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Negates the effects of muddy streams, and prevents you from being slowed down in water or oilsilt."
+   },
+   {
+    "level": 2,
+    "effect": "Also negates the effects of waves."
+   }
+  ]
+ },
+ {
+  "name": "Shock Absorber",
+  "kind": "decoration",
+  "description": "Disables damage reactions when you hit a friend or when a friend hits you.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Leap of Faith",
+  "kind": "armor",
+  "description": "Allows you to do a dive-evade when facing towards large monsters and extends the dive-evade distance.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Enables skill use."
+   }
+  ]
+ },
+ {
+  "name": "Jump Master",
+  "kind": "armor",
+  "description": "Prevents attacks from knocking you back during a jump.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Negates knockback during jumps."
+   }
+  ]
+ },
+ {
+  "name": "Cliffhanger",
+  "kind": "armor",
+  "description": "Decreases stamina depletion when climbing on vines.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces stamina depletion while climbing by 50%."
+   }
+  ]
+ },
+ {
+  "name": "Wide-Range",
+  "kind": "armor",
+  "description": "Allows the effects of certain items to also affect nearby allies.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Items affect nearby allies with 33% of their efficacy."
+   },
+   {
+    "level": 2,
+    "effect": "Items affect nearby allies in a wider radius with 33% of their efficacy."
+   },
+   {
+    "level": 3,
+    "effect": "Items affect nearby allies in a wider radius with 66% of their efficacy."
+   },
+   {
+    "level": 4,
+    "effect": "Items affect nearby allies in a much wider radius with 66% of their efficacy."
+   },
+   {
+    "level": 5,
+    "effect": "Items affect nearby allies in a much wider radius with full efficacy."
+   }
+  ]
+ },
+ {
+  "name": "Tool Specialist",
+  "kind": "armor",
+  "description": "Reduces the recharge time for specialized tools.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Shortens recharge time by 10%."
+   },
+   {
+    "level": 2,
+    "effect": "Shortens recharge time by 20%."
+   },
+   {
+    "level": 3,
+    "effect": "Shortens recharge time by 30%."
+   },
+   {
+    "level": 4,
+    "effect": "Shortens recharge time by 40%."
+   },
+   {
+    "level": 5,
+    "effect": "Shortens recharge time by 50%."
+   }
+  ]
+ },
+ {
+  "name": "Bombardier",
+  "kind": "armor",
+  "description": "Increases the damage of explosive items.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Explosive power +10%"
+   },
+   {
+    "level": 2,
+    "effect": "Explosive power +20%"
+   },
+   {
+    "level": 3,
+    "effect": "Explosive power +30%"
+   }
+  ]
+ },
+ {
+  "name": "Mushroomancer",
+  "kind": "armor",
+  "description": "Lets you digest mushrooms that would otherwise be inedible and gain their advantageous effects.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Lets you digest blue mushrooms and toadstools."
+   },
+   {
+    "level": 2,
+    "effect": "Additionally lets you digest nitroshrooms and parashrooms."
+   },
+   {
+    "level": 3,
+    "effect": "Additionally lets you digest mandragoras, devil's blight, and exciteshrooms."
+   }
+  ]
+ },
+ {
+  "name": "Item Prolonger",
+  "kind": "armor",
+  "description": "Extends the duration of some item effects.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Item effect duration +10%"
+   },
+   {
+    "level": 2,
+    "effect": "Item effect duration +25%"
+   },
+   {
+    "level": 3,
+    "effect": "Item effect duration +50%"
+   }
+  ]
+ },
+ {
+  "name": "Free Meal",
+  "kind": "armor",
+  "description": "Gives you a predetermined chance of consuming a food or drink item for free.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates 10% of the time."
+   },
+   {
+    "level": 2,
+    "effect": "Activates 25% of the time."
+   },
+   {
+    "level": 3,
+    "effect": "Activates 45% of the time."
+   }
+  ]
+ },
+ {
+  "name": "Speed Sharpening",
+  "kind": "weapon",
+  "description": "Speeds up weapon sharpening when using a whetstone.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Removes one cycle from the sharpening process."
+   },
+   {
+    "level": 2,
+    "effect": "Removes two cycles from the sharpening process."
+   }
+  ]
+ },
+ {
+  "name": "Stench Resistance",
+  "kind": "armor",
+  "description": "Grants protection against stench.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Reduces stench duration by 50%."
+   },
+   {
+    "level": 2,
+    "effect": "Prevents stench."
+   }
+  ]
+ },
+ {
+  "name": "Blindsider",
+  "kind": "armor",
+  "description": "Improves the effectiveness of flash attacks and items.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Improves the effectiveness of flash attacks and items."
+   }
+  ]
+ },
+ {
+  "name": "Botanist",
+  "kind": "armor",
+  "description": "Increases the quantity of herbs and other consumable items you gather.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "One extra consumable herb item per gather."
+   },
+   {
+    "level": 2,
+    "effect": "Additionally adds one extra consumable fruit, nut, or seed item per gather."
+   },
+   {
+    "level": 3,
+    "effect": "Additionally adds one extra consumable insect item per gather."
+   },
+   {
+    "level": 4,
+    "effect": "Additionally adds one extra consumable mushroom item per gather."
+   }
+  ]
+ },
+ {
+  "name": "Geologist",
+  "kind": "armor",
+  "description": "Increases the number of items you gain at gathering points.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "One extra item when gathering from bonepiles."
+   },
+   {
+    "level": 2,
+    "effect": "Additionally adds one extra item when gathering special items."
+   },
+   {
+    "level": 3,
+    "effect": "Additionally adds one extra item when gathering from mining outcrops."
+   }
+  ]
+ },
+ {
+  "name": "Entomologist",
+  "kind": "armor",
+  "description": "The bodies of small insect monsters won't be destroyed, allowing them to be carved.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Outdoorsman",
+  "kind": "armor",
+  "description": "Improves fishing, grilling, and transporting abilities.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Improves fishing, grilling, and transporting abilities."
+   }
+  ]
+ },
+ {
+  "name": "Exhaust Functionality",
+  "kind": "decoration",
+  "description": "Allows you to apply exhaust coatings",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Lets you use exhaust coatings."
+   }
+  ]
+ },
+ {
+  "name": "Slicked Blade",
+  "kind": "weapon",
+  "description": "Temporarily increases affinity when wet or when inflicted with bubbleblight. (Wet and bubbleblight effects stack.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Affinity +3% when wet, and +7% while afflicted with bubbleblight."
+   },
+   {
+    "level": 2,
+    "effect": "Affinity +6% when wet, and +14% while afflicted with bubbleblight."
+   },
+   {
+    "level": 3,
+    "effect": "Affinity +9% when wet, and +21% while afflicted with bubbleblight."
+   }
+  ]
+ },
+ {
+  "name": "Convert Thunder Resistance",
+  "kind": "weapon",
+  "description": "Increase to your weapon's elemental attack proportional to your thunder resistance.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Bladescale Loading",
+  "kind": "weapon",
+  "description": "Narrowly evading a monster's attack while your weapon is drawn grants special loaded ammo or applied coatings.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Bladescale Honing",
+  "kind": "weapon",
+  "description": "Narrowly evading a monster's attack while your weapon is drawn grants special sharpness.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Whiteflame Torrent",
+  "kind": "weapon",
+  "description": "Activate skill effect. (When used with Scorcher, does not stack but adds extra fire damage.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activate skill effect. (When used with Scorcher, does not stack but adds extra fire damage.)"
+   }
+  ]
+ },
+ {
+  "name": "Crackling Cornpopper",
+  "kind": "weapon",
+  "description": "Increases shelling power and fire attack while overheated.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates the skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Power Stone",
+  "kind": "weapon",
+  "description": "Temporarily increases attack upon mining materials.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Mining particularly rare materials greatly increases attack. (Attack increase has a maximum limit.)"
+   }
+  ]
+ },
+ {
+  "name": "Darkside",
+  "kind": "weapon",
+  "description": "Performing certain Lv 2 or higher charged slashes temporarily increases attack but also deals self-damage.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect. (Will not activate again for a set period of time)"
+   }
+  ]
+ },
+ {
+  "name": "Synergy",
+  "kind": "weapon",
+  "description": "Temporarily increases your affinity and the affinity of those around you after using a Rising Spiral Slash.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Synthetic Shield",
+  "kind": "weapon",
+  "description": "Temporarily increases your defense and the defense of those around you after a successful Perfect Guard.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Grillmaster",
+  "kind": "weapon",
+  "description": "Grill meat to sharpen your weapon and temporarily increase your attack(Duration and effect vary based on results.)",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ },
+ {
+  "name": "Rice Ball",
+  "kind": "armor",
+  "description": "Increases the attack power of Akuma actions and stun damage.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Increases the attack power of Akuma actions and stun damage"
+   }
+  ]
+ },
+ {
+  "name": "Catburglar",
+  "kind": "weapon",
+  "description": "Grants a small chance of obtaining various items when landing critical hits.",
+  "levels": [
+   {
+    "level": 1,
+    "effect": "Activates skill effect."
+   }
+  ]
+ }
+]
