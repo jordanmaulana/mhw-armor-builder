@@ -12,6 +12,7 @@ from decorations.models import Decoration
 from monsters.models import Monster
 from skills.models import SetBonus, Skill
 from weapons.models import Weapon
+from wilds import models as wilds
 
 User = get_user_model()
 
@@ -117,6 +118,86 @@ class WeaponSerializer(serializers.ModelSerializer):
             "elements",
             "element_hidden",
             "skill",
+        ]
+
+
+# Monster Hunter Wilds: shapes as close to World's as the game allows, so the builder reads both
+# the same way. What World has and Wilds does not (icons, hunts, secrets) is left out, and the
+# builder fills it in.
+class WildsSkillSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = wilds.Skill
+        fields = ["id", "name", "kind", "description", "max_level", "levels"]
+
+
+class WildsSetBonusSerializer(serializers.ModelSerializer):
+    skill = serializers.CharField(source="skill_id")
+
+    class Meta:
+        model = wilds.SetBonus
+        fields = ["id", "name", "kind", "skill", "tiers", "effects"]
+
+
+class WildsArmorSerializer(serializers.ModelSerializer):
+    skills = GrantedSkillSerializer(source="armor_skills", many=True)
+    set_bonus = serializers.CharField(source="set_bonus_id", allow_null=True)
+    group_skill = serializers.CharField(source="group_skill_id", allow_null=True)
+
+    class Meta:
+        model = wilds.Armor
+        fields = [
+            "id",
+            "name",
+            "type",
+            "rank",
+            "series",
+            "rarity",
+            "defense",
+            "slots",
+            "fire_res",
+            "water_res",
+            "thunder_res",
+            "ice_res",
+            "dragon_res",
+            "skills",
+            "set_bonus",
+            "group_skill",
+        ]
+
+
+class WildsDecorationSerializer(serializers.ModelSerializer):
+    skills = GrantedSkillSerializer(source="decoration_skills", many=True)
+
+    class Meta:
+        model = wilds.Decoration
+        fields = ["id", "name", "kind", "slot", "rarity", "skills"]
+
+
+class WildsTalismanSerializer(serializers.ModelSerializer):
+    skills = GrantedSkillSerializer(source="talisman_skills", many=True)
+
+    class Meta:
+        model = wilds.Talisman
+        fields = ["id", "name", "rarity", "skills"]
+
+
+class WildsWeaponSerializer(serializers.ModelSerializer):
+    skills = GrantedSkillSerializer(source="weapon_skills", many=True)
+
+    class Meta:
+        model = wilds.Weapon
+        fields = [
+            "id",
+            "name",
+            "type",
+            "rarity",
+            "attack",
+            "affinity",
+            "defense",
+            "slots",
+            "elements",
+            "element_hidden",
+            "skills",
         ]
 
 

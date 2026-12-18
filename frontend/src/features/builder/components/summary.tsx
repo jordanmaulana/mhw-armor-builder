@@ -76,17 +76,22 @@ export function Summary({ totals }: { totals: Totals }) {
           <ul>
             {totals.skills.map(({ skill, points, level, bonus }) => (
               <li key={skill.id} className={`flex items-center gap-3 py-2 ${RULE}`}>
-                <img
-                  src={skill.icon_url}
-                  alt=""
-                  loading="lazy"
-                  referrerPolicy="no-referrer"
-                  // hotlinked from the wiki: if it fails, keep its box so the names stay aligned
-                  onError={(e) => {
-                    e.currentTarget.style.visibility = "hidden";
-                  }}
-                  className="size-8 shrink-0"
-                />
+                {/* Wilds' skills have no icons: the box alone, so the names stay aligned */}
+                {skill.icon_url ? (
+                  <img
+                    src={skill.icon_url}
+                    alt=""
+                    loading="lazy"
+                    referrerPolicy="no-referrer"
+                    // hotlinked from the wiki: if it fails, keep its box so the names stay aligned
+                    onError={(e) => {
+                      e.currentTarget.style.visibility = "hidden";
+                    }}
+                    className="size-8 shrink-0"
+                  />
+                ) : (
+                  <span aria-hidden className="size-8 shrink-0" />
+                )}
                 <div className="flex min-w-0 flex-1 flex-col gap-1">
                   {/* what each level does is behind the icon, not on the row: one line a skill
                       made the list three times as long */}

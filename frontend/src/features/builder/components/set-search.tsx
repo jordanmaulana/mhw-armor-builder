@@ -56,6 +56,10 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
     [saved, catalog],
   );
 
+  const bonusSkills = useMemo(
+    () => new Set([...catalog.setBonuses.values()].flatMap((bonus) => bonus.skill ?? [])),
+    [catalog],
+  );
   // Only a large monster can be marked: the small ones are slain on the way to anything.
   const monsters = useMemo(
     () => [...catalog.monsters.values()].filter((monster) => monster.type === "large"),
@@ -254,10 +258,13 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
             >
               Add skill
             </button>
-            <button type="button" onClick={() => setMarking(true)} className={BUTTON}>
-              Unslain monsters
-              {unslain.size > 0 && <span className="tabular-nums"> ({unslain.size})</span>}
-            </button>
+            {/* Wilds' catalog has no monsters: its armor is not tied to any */}
+            {monsters.length > 0 && (
+              <button type="button" onClick={() => setMarking(true)} className={BUTTON}>
+                Unslain monsters
+                {unslain.size > 0 && <span className="tabular-nums"> ({unslain.size})</span>}
+              </button>
+            )}
             {wanted.length >= MAX_WANTED && (
               <span className="text-moss">{MAX_WANTED} is the most one search takes.</span>
             )}
@@ -348,8 +355,10 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
       {adding && (
         <Picker
           title="Choose a skill"
+          // not a Wilds bonus's own skill: the search does not look at set bonuses
           items={[...catalog.skills.values()].filter(
-            (skill) => !wanted.some((target) => target.skill === skill.id),
+            (skill) =>
+              !bonusSkills.has(skill.id) && !wanted.some((target) => target.skill === skill.id),
           )}
           skills={catalog.skills}
           detail={(skill) => skill.description}
