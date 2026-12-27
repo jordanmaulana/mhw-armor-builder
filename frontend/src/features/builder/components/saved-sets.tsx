@@ -1,6 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { useAtom } from "jotai";
 
+import { charmOf } from "@/features/builder/appraised";
 import { Picker } from "@/features/builder/components/picker";
 import { isEmpty, keyOf, named, save } from "@/features/builder/saved";
 import { savedSetsAtom } from "@/features/builder/state";
@@ -72,7 +73,7 @@ export function SavedSets({ catalog, build, onLoad }: SavedSetsProps) {
             ...ARMOR_TYPES.map(
               (type) => catalog.armors.get(set.build.pieces[type]?.armorId ?? "")?.name,
             ),
-            catalog.charms.get(set.build.charmId ?? "")?.name,
+            charmOf(catalog, set.build.charmId)?.name,
           ]
             .filter(Boolean)
             .join(" · "),

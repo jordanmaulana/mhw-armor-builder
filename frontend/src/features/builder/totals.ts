@@ -1,3 +1,4 @@
+import { charmOf } from "./appraised.ts";
 import type { Build, Catalog, GrantedSkill, SetBonus, Skill, Weapon } from "./types.ts";
 
 export const ELEMENTS = ["fire", "water", "thunder", "ice", "dragon"] as const;
@@ -88,7 +89,7 @@ export function computeTotals(build: Build, catalog: Catalog): Totals {
     }
     for (const id of piece.decoIds) grant(id ? catalog.decorations.get(id)?.skills : undefined);
   }
-  grant(build.charmId ? catalog.charms.get(build.charmId)?.skills : undefined);
+  grant(charmOf(catalog, build.charmId)?.skills);
   // a build saved before weapons were here has no such key: `held` can be undefined, not just null
   const held = build.weapon;
   const weapon = held && catalog.weapons.get(held.weaponId);

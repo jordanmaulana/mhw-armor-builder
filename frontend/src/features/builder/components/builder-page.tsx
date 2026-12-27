@@ -9,6 +9,7 @@ import {
   SlotButton,
   SlotGem,
 } from "@/features/builder/components/equip-row";
+import { charmOf } from "@/features/builder/appraised";
 import { Picker } from "@/features/builder/components/picker";
 import { SavedSets } from "@/features/builder/components/saved-sets";
 import { SetSearch } from "@/features/builder/components/set-search";
@@ -329,7 +330,7 @@ export function BuilderPage() {
     );
   }
 
-  const charm = build.charmId ? catalog.charms.get(build.charmId) : undefined;
+  const charm = charmOf(catalog, build.charmId);
 
   return (
     <main className="smithy min-h-screen text-bone">
