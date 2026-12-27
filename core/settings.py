@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     "weapons",
     "items",
     "monsters",
+    "wilds",
 ]
 
 REST_FRAMEWORK = {

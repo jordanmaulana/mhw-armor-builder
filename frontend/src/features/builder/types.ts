@@ -1,3 +1,8 @@
+// The two games the builder holds. Each has its own catalog, from its own endpoints, and its own
+// build, wanted skills, locks and saved sets: nothing is shared between the two.
+export const GAMES = ["mhw", "wilds"] as const;
+export type Game = (typeof GAMES)[number];
+
 export const ARMOR_TYPES = ["head", "chest", "arms", "waist", "legs"] as const;
 export type ArmorType = (typeof ARMOR_TYPES)[number];
 
@@ -24,6 +29,9 @@ export interface SetBonus {
   icon_url: string;
   effects: string[]; // effects[i] describes tiers[i]
   tiers: { pieces: number; skill: string }[]; // lowest threshold first
+  // Wilds: the bonus is a skill of its own (a Skill id), whose level is the tiers reached.
+  // World's tiers each grant a skill by name instead, and have none.
+  skill?: string;
 }
 
 export interface Armor {
@@ -42,6 +50,8 @@ export interface Armor {
   icon_url_female: string;
   skills: GrantedSkill[];
   set_bonus: string | null; // SetBonus id
+  // Wilds: a second bonus, the group skill (3 pieces that share it, whatever their set)
+  group_skill?: string | null;
   // what its recipe asks to have slain: one list per material, the ids of the monsters that
   // drop it. One of each list is enough; [] is a piece forged from ore, bone or a ticket
   hunts: string[][];
@@ -51,7 +61,9 @@ export interface Decoration {
   id: string;
   name: string;
   slot: number; // slot level it needs
-  rarity: number;
+  rarity: number | null;
+  // Wilds: a weapon jewel goes in a weapon's slots, an armor jewel in armor's. World's fit both
+  kind?: "weapon" | "armor";
   skills: GrantedSkill[];
 }
 
@@ -95,6 +107,8 @@ export interface Weapon {
   element_hidden: boolean; // needs Free Elem/Ammo Up
   // a name, not an id: a skill, a set bonus or a set-bonus skill, whichever the weapon carries
   skill: string;
+  // Wilds: the skills it grants, which count like armor's. World's weapon has `skill` instead
+  skills?: GrantedSkill[];
 }
 
 export interface Monster {
@@ -105,6 +119,7 @@ export interface Monster {
 }
 
 export interface Catalog {
+  game?: Game; // World when left out
   skills: Map<string, Skill>;
   setBonuses: Map<string, SetBonus>;
   armors: Map<string, Armor>;

@@ -1,0 +1,631 @@
+[
+ {
+  "name": "Gore Magala's Tyranny",
+  "kind": "set",
+  "description": "Infects you with Frenzy when against Large Monsters",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Black Eclipse I",
+    "effect": "Infects you with Frenzy when against large monsters."
+   },
+   {
+    "pieces": 4,
+    "name": "Black Eclipse II",
+    "effect": "Infects you with Frenzy and raises attack when against large monsters. Attack power increases upon recovery."
+   }
+  ]
+ },
+ {
+  "name": "Nu Udra's Mutiny",
+  "kind": "set",
+  "description": "Increases the damage output while Resentment is active",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Bad Blood I",
+    "effect": "Deals moderate additional damage while the Resentment skill is active."
+   },
+   {
+    "pieces": 4,
+    "name": "Bad Blood II",
+    "effect": "Deals additional damage while the Resentment skill is active."
+   }
+  ]
+ },
+ {
+  "name": "Soul of the Dark Knight",
+  "kind": "set",
+  "description": "May increase some Great Swords LV 3 charged slashes, and grants you a special action called The Blackest Night.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Dark Arts",
+    "effect": "Having recoverable damage increases elemental attack, and some great sword Lv 3 charged slashes are strengthened."
+   },
+   {
+    "pieces": 4,
+    "name": "The Blackest Night",
+    "effect": "Allows you to perform the special action: The Blackest Night."
+   }
+  ]
+ },
+ {
+  "name": "Dreamspell Prayer",
+  "kind": "set",
+  "description": "During Dreamspell, adds special items to quest rewards.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Dreamspell Boon I",
+    "effect": "During Dreamspell, adds special items to quest rewards. (No effect when joining mid-quest.)"
+   },
+   {
+    "pieces": 4,
+    "name": "Dreamspell Boon II",
+    "effect": "During Dreamspell, adds special items to quest rewards, and greatly boosts attack and defense."
+   }
+  ]
+ },
+ {
+  "name": "Arkveld's Hunger",
+  "kind": "set",
+  "description": "Regenerates health as you continually attack a monster.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Hasten Recovery I",
+    "effect": "Regenerates a small amount of your health as you continually attack a monster. Recovery varies by weapon."
+   },
+   {
+    "pieces": 4,
+    "name": "Hasten Recovery II",
+    "effect": "Regenerates your health as you continually attack a monster. Recovery varies by weapon."
+   }
+  ]
+ },
+ {
+  "name": "Seregios's Tenacity",
+  "kind": "set",
+  "description": "Increases the duration of Adrenaline Rush. Can also increase attack.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Razor's Edge I",
+    "effect": "Extends the duration of Adrenaline Rush. If triggered again while the skill is active, extends the effect duration once."
+   },
+   {
+    "pieces": 4,
+    "name": "Razor's Edge II",
+    "effect": "Additionally, if triggered again while the skill is active, further increases attack."
+   }
+  ]
+ },
+ {
+  "name": "Leviathan's Fury",
+  "kind": "set",
+  "description": "Can temporarily increase affinity and deal extra thunder damage",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Azure Bolt I",
+    "effect": "Temporarily increases affinity and can deal extra thunder damage upon buildup. (Excludes some attacks.)"
+   },
+   {
+    "pieces": 4,
+    "name": "Azure Bolt II",
+    "effect": "Further increases additional thunder damage and moderately extends the duration affinity is increased."
+   }
+  ]
+ },
+ {
+  "name": "Flamefete Prayer",
+  "kind": "set",
+  "description": "During Flamefete, adds special items to quest rewards.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Flamefete Boon I",
+    "effect": "During Flamefete, adds special items to quest rewards."
+   },
+   {
+    "pieces": 4,
+    "name": "Flamefete Boon II",
+    "effect": "During Flamefete, adds special items to quest rewards, and greatly boosts attack and defense."
+   }
+  ]
+ },
+ {
+  "name": "Blangonga's Spirit",
+  "kind": "set",
+  "description": "Increases attack by using the To Victory! gesture",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "War Cry I",
+    "effect": "Using the To Victory! gesture moderately increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters."
+   },
+   {
+    "pieces": 4,
+    "name": "War Cry II",
+    "effect": "Using the To Victory! gesture increases attack temporarily to nearby allies. Greatly effects Palicoes and Support Hunters."
+   }
+  ]
+ },
+ {
+  "name": "Omega Resonance",
+  "kind": "set",
+  "description": "Increases attack or affinity when certain conditions are met.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Resonance I",
+    "effect": "(When quest starts) Local and Remote Resonance alternate, increasing attack or affinity when conditions are met."
+   },
+   {
+    "pieces": 4,
+    "name": "Resonance II",
+    "effect": "Increases the effects of Resonance I, and the effect of the weapon skill Synthetic Shield or the effect of Synergy."
+   }
+  ]
+ },
+ {
+  "name": "Jin Dahaad's Revolt",
+  "kind": "set",
+  "description": "Increases attack after recovering from certain status effects",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Binding Counter I",
+    "effect": "Increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash."
+   },
+   {
+    "pieces": 4,
+    "name": "Binding Counter II",
+    "effect": "Greatly increases attack after recovering from webbed status, frostblight, being pinned, or a Power Clash."
+   }
+  ]
+ },
+ {
+  "name": "Lumenhymn Prayer",
+  "kind": "set",
+  "description": "The Lumenhymn event adds special items to quest rewards.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Lumenhymn Boon I",
+    "effect": "During Lumenhymn, adds special items to quest rewards. (No effect when joining mid-quest.)"
+   },
+   {
+    "pieces": 4,
+    "name": "Lumenhymn Boon II",
+    "effect": "During Lumenhymn, adds special items to quest rewards, and greatly boosts attack and defense."
+   }
+  ]
+ },
+ {
+  "name": "Gogmapocalypse",
+  "kind": "set",
+  "description": "Increases elemental damage when large monsters become enraged",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Mutual Hostility I",
+    "effect": "Increases elemental attack when large monsters become enraged."
+   },
+   {
+    "pieces": 4,
+    "name": "Mutual Hostility II",
+    "effect": "Level I effect is increased, and you gain a temporary damage barrier. (Barrier reactivates after cooldown.)"
+   }
+  ]
+ },
+ {
+  "name": "Gravios's Protection",
+  "kind": "set",
+  "description": "Reduces damage taken when health is full",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Flawless Armor I",
+    "effect": "Reduces the damage you take by 5% when your health is full."
+   },
+   {
+    "pieces": 4,
+    "name": "Flawless Armor II",
+    "effect": "Reduces the damage you take by 10% when your health is full."
+   }
+  ]
+ },
+ {
+  "name": "Ebony Odogaron's Power",
+  "kind": "set",
+  "description": "Increases the duration of the Burst skill",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Burst Boost I",
+    "effect": "Extends the duration of the Burst skill and grants attack +3 while Burst is active."
+   },
+   {
+    "pieces": 4,
+    "name": "Burst Boost II",
+    "effect": "Further extends the duration of the Burst skill and grants attack +10 while Burst is active."
+   }
+  ]
+ },
+ {
+  "name": "Doshaguma's Might",
+  "kind": "set",
+  "description": "Temporarily increases attack after a successful Power Clash or Offset attack.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Powerhouse I",
+    "effect": "Temporarily grants attack +10 after a successful Power Clash or Offset attack"
+   },
+   {
+    "pieces": 4,
+    "name": "Powerhouse II",
+    "effect": "Temporarily grants attack +25 after a successful Power Clash or Offset attack"
+   }
+  ]
+ },
+ {
+  "name": "Fulgur Anjanath's Will",
+  "kind": "set",
+  "description": "Grants an additional Stamina Gauge",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Second Wind I",
+    "effect": "Grants an additional Stamina Gauge."
+   },
+   {
+    "pieces": 4,
+    "name": "Second Wind II",
+    "effect": "Grants an additional long Stamina Gauge."
+   }
+  ]
+ },
+ {
+  "name": "Guardian Arkveld's Vitality",
+  "kind": "set",
+  "description": "Restores health when destroying a wound on a Large Monster",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Decimator I",
+    "effect": "Restores a moderate amount of health when destroying a wound on a large monster."
+   },
+   {
+    "pieces": 4,
+    "name": "Decimator II",
+    "effect": "Restores health when destroying a wound on a large monster."
+   }
+  ]
+ },
+ {
+  "name": "Rathalos's Flare",
+  "kind": "set",
+  "description": "Chance to deal additional Fire Damage after landing an attack.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Scorcher I",
+    "effect": "Chance to deal additional fire damage after landing an attack."
+   },
+   {
+    "pieces": 4,
+    "name": "Scorcher II",
+    "effect": "Increases additional fire damage after landing an attack."
+   }
+  ]
+ },
+ {
+  "name": "Mizutsune's Prowess",
+  "kind": "set",
+  "description": "Prevents major bubbleblight, and increases evasion with minor bubbleblight",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Bubbly Dance I",
+    "effect": "Prevents major bubbleblight and increases evasion while afflicted with minor bubbleblight."
+   },
+   {
+    "pieces": 4,
+    "name": "Bubbly Dance II",
+    "effect": "Prevents major bubbleblight and ups evasion while afflicted. Trigger minor bubbleblight by evading many times."
+   }
+  ]
+ },
+ {
+  "name": "Zoh Shia's Pulse",
+  "kind": "set",
+  "description": "Allows the Health Gauge to slowly recover up to the max value, even if there is no red portion.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Super Recovery I",
+    "effect": "Allows the Health Gauge to continue to slowly recover up to the max value, even if there is no red portion."
+   },
+   {
+    "pieces": 4,
+    "name": "Super Recovery II",
+    "effect": "Allows the Health Gauge to continue to recover up to the max value, even if there is no red portion."
+   }
+  ]
+ },
+ {
+  "name": "Rey Dau's Voltage",
+  "kind": "set",
+  "description": "Increases the activation time of the Latent Power skill",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Thunderous Roar I",
+    "effect": "Moderately extends the activation time of the Latent Power skill."
+   },
+   {
+    "pieces": 4,
+    "name": "Thunderous Roar II",
+    "effect": "Extends the activation time of the Latent Power skill."
+   }
+  ]
+ },
+ {
+  "name": "Uth Duna's Cover",
+  "kind": "set",
+  "description": "Increases defense when using a specialized tool",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Protective Veil I",
+    "effect": "Increases defense temporarily when using a specialized tool."
+   },
+   {
+    "pieces": 4,
+    "name": "Protective Veil II",
+    "effect": "Greatly increases defense and resistance temporarily when using a specialized tool."
+   }
+  ]
+ },
+ {
+  "name": "Xu Wu's Vigor",
+  "kind": "set",
+  "description": "Increases attack after eating certain items",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Protein Fiend I",
+    "effect": "Temporarily grants attack +15 after eating items such as well-done steak."
+   },
+   {
+    "pieces": 4,
+    "name": "Protein Fiend II",
+    "effect": "Temporarily grants attack +25 after eating items such as well-done steak."
+   }
+  ]
+ },
+ {
+  "name": "Blossomdance Prayer",
+  "kind": "set",
+  "description": "During Blossomdance, adds special items to quest rewards.",
+  "tiers": [
+   {
+    "pieces": 2,
+    "name": "Blossomdance Boon I",
+    "effect": "During Blossomdance, adds special items to quest rewards."
+   },
+   {
+    "pieces": 4,
+    "name": "Blossomdance Boon II",
+    "effect": "During Blossomdance, adds special items to quest rewards, and greatly boosts attack and defense"
+   }
+  ]
+ },
+ {
+  "name": "Neopteron Alert",
+  "kind": "group",
+  "description": "Increases the amount of Honey you gain from gathering points.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Honey Hunter",
+    "effect": "Increases the amount of Honey you gain from gathering points."
+   }
+  ]
+ },
+ {
+  "name": "Neopteron Camouflage",
+  "kind": "group",
+  "description": "Increases movement speed while crouching, and makes it easier to escape Large Monsters' detection.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Fleetfoot",
+    "effect": "Increases movement speed while crouching, and makes it easier to escape Large Monsters' detection."
+   }
+  ]
+ },
+ {
+  "name": "Scaling Prowess",
+  "kind": "group",
+  "description": "Makes it easier to mount Monsters and to wound them once mounted.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Master Mounter",
+    "effect": "Makes it easier to mount Monsters and to wound them once mounted."
+   }
+  ]
+ },
+ {
+  "name": "Scale Layering",
+  "kind": "group",
+  "description": "Temporarily reduces stamina depletion when health is at 40% or lower.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Adrenaline",
+    "effect": "Temporarily reduces stamina depletion when health is at 40% or lower."
+   }
+  ]
+ },
+ {
+  "name": "Flexible Leathercraft",
+  "kind": "group",
+  "description": "Increases gathering speed, and prevents knock back when gathering or carving.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Hunter Gatherer",
+    "effect": "Increases gathering speed, and prevents knock back when gathering or carving."
+   }
+  ]
+ },
+ {
+  "name": "Buttery Leathercraft",
+  "kind": "group",
+  "description": "Increases your Affinity temporarily when sliding on terrain.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Affinity Sliding",
+    "effect": "Increases your Affinity temporarily when sliding on terrain."
+   }
+  ]
+ },
+ {
+  "name": "Fortifying Pelt",
+  "kind": "group",
+  "description": "Increases attack and defense after fainting during a quest. (Can be used twice.)",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Fortify",
+    "effect": "Increases attack and defense after fainting during a quest. (Can be used twice.)"
+   }
+  ]
+ },
+ {
+  "name": "Alluring Pelt",
+  "kind": "group",
+  "description": "Increases the attention drawn to you when attacking a monster.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Diversion",
+    "effect": "Increases the attention drawn to you when attacking a monster."
+   }
+  ]
+ },
+ {
+  "name": "Lord's Favor",
+  "kind": "group",
+  "description": "Temporarily increases attack power when using effects like Melody Effects that affect companions in range.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Inspiration",
+    "effect": "Temporarily increases attack power when using effects like Melody Effects that affect companions in range."
+   }
+  ]
+ },
+ {
+  "name": "Lord's Fury",
+  "kind": "group",
+  "description": "Increases attack when inflicted with ailments.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Resuscitate",
+    "effect": "Increases attack when inflicted with ailments."
+   }
+  ]
+ },
+ {
+  "name": "Guardian's Pulse",
+  "kind": "group",
+  "description": "Increases recovery speed of stamina and red gauge when near Wylkrystals.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Wylk Burst",
+    "effect": "Increases recovery speed of stamina and red gauge when near Wylkrystals."
+   }
+  ]
+ },
+ {
+  "name": "Guardian's Protection",
+  "kind": "group",
+  "description": "Reduces elemental and unique damage while in the Ruins of Wyveria.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Ward of Wyveria",
+    "effect": "Reduces elemental and unique damage while in the Ruins of Wyveria."
+   }
+  ]
+ },
+ {
+  "name": "Imparted Wisdom",
+  "kind": "group",
+  "description": "Increases the chance of finding rare gathering points.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Forager's Luck",
+    "effect": "Increases the chance of finding rare gathering points."
+   }
+  ]
+ },
+ {
+  "name": "Lord's Soul",
+  "kind": "group",
+  "description": "Boosts attack and lowers defense but lets you survive one lethal hit. Afterwards, boosts defense and res.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Guts (Tenacity)",
+    "effect": "Boosts attack and lowers defense but lets you survive one lethal hit. Afterwards, boosts defense and res."
+   }
+  ]
+ },
+ {
+  "name": "Festival Spirit",
+  "kind": "group",
+  "description": "Lets you carve one additional time from carcasses during quests.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Carving Master",
+    "effect": "Lets you carve one additional time from carcasses during quests."
+   }
+  ]
+ },
+ {
+  "name": "Glory's Favor",
+  "kind": "group",
+  "description": "Increases quest target rewards. (No effect when joining mid-quest.)",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Luck",
+    "effect": "Increases quest target rewards. (No effect when joining mid-quest.)"
+   }
+  ]
+ },
+ {
+  "name": "Master of the Fist",
+  "kind": "group",
+  "description": "Increases power of special actions. Drive Impacts can trigger offset attacks. Further increases power of offset attacks.",
+  "tiers": [
+   {
+    "pieces": 3,
+    "name": "Satsui no Hado",
+    "effect": "Increases power of special actions. Drive Impacts can trigger offset attacks. Further increases power of offset attacks."
+   }
+  ]
+ }
+]

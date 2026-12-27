@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useAtom } from "jotai";
 import { RESET } from "jotai/utils";
-import { Sword } from "lucide-react";
+import { ChevronDown, Sword } from "lucide-react";
 
 import { LoadingScreen } from "@/components/loading-screen";
 import {
@@ -16,15 +16,17 @@ import { SoundToggle } from "@/features/builder/components/sound-toggle";
 import { Summary } from "@/features/builder/components/summary";
 import { Support } from "@/features/builder/components/support";
 import { useCatalog } from "@/features/builder/hooks";
-import { buildAtom, lockedAtom } from "@/features/builder/state";
+import { buildAtom, gameAtom, lockedAtom } from "@/features/builder/state";
 import { computeTotals, describeWeapon } from "@/features/builder/totals";
 import {
   ARMOR_TYPES,
+  GAMES,
   WEAPON_TYPES,
   type Armor,
   type ArmorType,
   type Build,
   type EquippedWeapon,
+  type Game,
   type Lockable,
   type Piece,
   type Weapon,
@@ -37,6 +39,11 @@ const LABELS: Record<ArmorType, string> = {
   arms: "Arms",
   waist: "Waist",
   legs: "Legs",
+};
+
+const GAME_NAMES: Record<Game, string> = {
+  mhw: "Monster Hunter: World",
+  wilds: "Monster Hunter Wilds",
 };
 
 const WEAPON_LABELS: Record<WeaponType, string> = {
@@ -93,6 +100,7 @@ type Picking =
   | { kind: "charm" };
 
 export function BuilderPage() {
+  const [game, setGame] = useAtom(gameAtom);
   const { data: catalog, isError } = useCatalog();
   const [build, setBuild] = useAtom(buildAtom);
   // the rows the set search keeps as they are; only the search minds, every row still edits
@@ -143,6 +151,8 @@ export function BuilderPage() {
       ),
     );
   };
+  // Wilds calls it a talisman
+  const charmLabel = game === "wilds" ? "Talisman" : "Charm";
   // `?.` on build.weapon throughout: a build saved before weapons has no such key
   const held = catalog.weapons.get(build.weapon?.weaponId ?? "");
 
@@ -150,15 +160,18 @@ export function BuilderPage() {
     if (!picking || !catalog) return null;
 
     // a slot is a slot, on a piece of armor or on the weapon
+    // In Wilds a jewel is for a weapon or for armor (`kind`); World's fit both.
     const decorationPicker = (
       level: number,
       selectedId: string | null | undefined,
       onPick: (id: string | null) => void,
+      on: "weapon" | "armor",
     ) => (
       <Picker
         title={`Choose a decoration for the level ${level} slot`}
         items={[...catalog.decorations.values()].filter(
-          (decoration) => decoration.slot <= level,
+          (decoration) =>
+            decoration.slot <= level && (decoration.kind ?? on) === on,
         )}
         skills={catalog.skills}
         selectedId={selectedId}
@@ -174,7 +187,7 @@ export function BuilderPage() {
     if (picking.kind === "charm") {
       return (
         <Picker
-          title="Choose a charm"
+          title={`Choose a ${charmLabel.toLowerCase()}`}
           items={[...catalog.charms.values()]}
           skills={catalog.skills}
           selectedId={build.charmId}
@@ -212,7 +225,7 @@ export function BuilderPage() {
             value: weaponSort,
             onChange: setWeaponSort,
           }}
-          detail={describeWeapon}
+          detail={(weapon) => describeWeapon(weapon, catalog.skills)}
           onClose={close}
           meta={(weapon) => (
             <span className="flex items-baseline gap-0.5 tabular-nums">
@@ -252,6 +265,7 @@ export function BuilderPage() {
             });
           }
         },
+        "weapon",
       );
     }
 
@@ -311,6 +325,7 @@ export function BuilderPage() {
           });
         }
       },
+      "armor",
     );
   }
 
@@ -324,9 +339,26 @@ export function BuilderPage() {
         <header className="flex items-baseline justify-between gap-4 pb-4">
           {/* the game titles a screen with its path: "Smithy ▸ Change Equipment" */}
           <h1 className="font-serif text-2xl text-aqua text-shadow-glow sm:text-3xl">
-            <span className="block text-lg text-aqua/80 sm:inline sm:text-3xl">
-              Monster Hunter: World
-            </span>
+            {/* The game is the title's first part, and choosing it there switches everything:
+                each game keeps its own set, wanted skills, locks and saved sets. */}
+            <label className="relative inline-flex items-baseline text-lg text-aqua/80 sm:text-3xl">
+              <span className="sr-only">Game</span>
+              <select
+                value={game}
+                onChange={(event) => setGame(event.target.value as Game)}
+                className="cursor-pointer appearance-none bg-transparent pr-6 font-serif text-aqua/80 hover:text-aqua focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hunt sm:pr-8"
+              >
+                {GAMES.map((value) => (
+                  <option key={value} value={value} className="bg-hide text-base text-bone">
+                    {GAME_NAMES[value]}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown
+                aria-hidden
+                className="pointer-events-none absolute right-0 bottom-1 size-4 sm:bottom-1.5 sm:size-6"
+              />
+            </label>
             <span
               aria-hidden
               className="mx-3 hidden text-xl text-aqua/80 sm:inline"
@@ -366,7 +398,7 @@ export function BuilderPage() {
                   // the dataset has no weapon icons
                   glyph={<Sword aria-hidden className="size-6 text-moss" />}
                   meta={held && `Attack ${held.attack}`}
-                  detail={held && describeWeapon(held)}
+                  detail={held && describeWeapon(held, catalog.skills)}
                   skills={catalog.skills}
                   onChoose={() => setPicking({ kind: "weapon" })}
                   locked={locked.includes("weapon")}
@@ -427,8 +459,8 @@ export function BuilderPage() {
                   );
                 })}
                 <EquipRow
-                  label="Charm"
-                  emptyText="Choose a charm"
+                  label={charmLabel}
+                  emptyText={`Choose a ${charmLabel.toLowerCase()}`}
                   item={charm}
                   icon={charm?.icon_url}
                   skills={catalog.skills}
