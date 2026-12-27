@@ -3,15 +3,17 @@ import { useAtom, useAtomValue } from "jotai";
 import { ChevronDown, ChevronUp, X } from "lucide-react";
 
 import { Picker } from "@/features/builder/components/picker";
+import { charmOf, isAppraised } from "@/features/builder/appraised";
 import { MAX_WANTED, type Locked } from "@/features/builder/recommend";
 import type { Query } from "@/features/builder/recommend.worker";
 import { keyOf } from "@/features/builder/saved";
 import { lockedAtom, unslainAtom, wantedAtom } from "@/features/builder/state";
-import { computeTotals, effectAt } from "@/features/builder/totals";
+import { computeTotals, describeSkills, effectAt } from "@/features/builder/totals";
 import {
   ARMOR_TYPES,
   type Build,
   type Catalog,
+  type Charm,
   type Monster,
 } from "@/features/builder/types";
 import { useSets } from "@/features/builder/use-sets";
@@ -30,6 +32,12 @@ const MONSTER_SEARCH = {
   label: "Search by name or species",
   hint: "Try part of a name or a species, like “elder”.",
 };
+// An appraised talisman is named with what has to be on it: that is the whole of what it is.
+const describeCharm = (charm: Charm | undefined, catalog: Catalog) =>
+  charm && isAppraised(charm.id)
+    ? `${charm.name}: ${describeSkills(charm.skills, catalog.skills)}`
+    : charm?.name;
+
 // "elder_dragon" as the game writes a species: Elder Dragon
 const species = (monster: Monster) =>
   monster.species.replace(/_/g, " ").replace(/\b\w/g, (letter) => letter.toUpperCase());
@@ -86,7 +94,7 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
       }),
     ),
     charmId:
-      lockedRows.includes("charm") && catalog.charms.has(build.charmId ?? "")
+      lockedRows.includes("charm") && charmOf(catalog, build.charmId)
         ? build.charmId
         : null,
     weapon:
@@ -136,7 +144,7 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
           ).length,
           names: [
             ...ARMOR_TYPES.map((type) => catalog.armors.get(set.pieces[type]?.armorId ?? "")?.name),
-            catalog.charms.get(set.charmId ?? "")?.name,
+            describeCharm(charmOf(catalog, set.charmId), catalog),
           ].filter(Boolean),
         };
       }) ?? [],
@@ -154,6 +162,7 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
   const lackingNames = new Intl.ListFormat("en").format(
     lacking.map(({ skill }) => catalog.skills.get(skill)?.name ?? ""),
   );
+  const lucky = sets.some(({ set }) => isAppraised(set.charmId));
   const equipped = keyOf(build);
   // A set found a beat ago, for another weapon or other locks, keeps what is in hand now: its
   // armor still stands, but the old weapon is not to come back, nor is a row locked since.
@@ -304,10 +313,16 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
                   `Not counting ${leftOut} ${leftOut === 1 ? "piece" : "pieces"} of monsters not yet slain. `}
                 Choosing a set replaces the current one{locks > 0 && ", except what is locked"}.
               </p>
+              {lucky && (
+                <p className="px-4 pb-3 text-sm">
+                  Appraised talismans are random. A set that names one needs a talisman with the
+                  skills listed after it; the other sets need none.
+                </p>
+              )}
               {lacking.length > 0 && (
                 <p className="px-4 pb-3 text-sm">
-                  {lackingNames} {lacking.length === 1 ? "comes" : "come"} only from a weapon and
-                  its jewels.{" "}
+                  {lackingNames} {lacking.length === 1 ? "comes" : "come"} only from a weapon, its
+                  jewels or an appraised talisman.{" "}
                   {searched
                     ? `${searched.name} can’t reach every weapon skill you want at once, so the next sets may trade one for another.`
                     : "Choose a weapon to search with its slots."}

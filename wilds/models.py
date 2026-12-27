@@ -144,7 +144,7 @@ class DecorationSkill(WildsModel):
 
 
 class Talisman(WildsModel):
-    # World's charm: one skill, no slots. Only the fixed ones; the random ones are not here
+    # World's charm: one skill, no slots. Only the forged ones: the frontend makes up the appraised
     name = models.CharField(max_length=100, unique=True)
     rarity = models.PositiveSmallIntegerField(null=True, blank=True)
     skills = models.ManyToManyField(Skill, through="TalismanSkill", related_name="talismans")
