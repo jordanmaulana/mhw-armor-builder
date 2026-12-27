@@ -15,6 +15,7 @@ import {
   type Monster,
 } from "@/features/builder/types";
 import { useSets } from "@/features/builder/use-sets";
+import { weaponOnly } from "@/features/builder/wilds-search";
 
 const FOCUS = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hunt";
 const BAND = "mx-4 bg-plate py-1 text-center font-serif text-lg text-aqua/70";
@@ -140,6 +141,18 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
         };
       }) ?? [],
     [answer, catalog],
+  );
+  // Why the best set misses a target when the armor is not to blame: in Wilds some skills come
+  // from the weapon alone, and there is none in hand or its few slots are full. Said of the
+  // query the sets answer, like the rest of them.
+  const fromWeapon = useMemo(
+    () => (catalog.game === "wilds" ? weaponOnly(catalog) : new Set<string>()),
+    [catalog],
+  );
+  const lacking = sets[0]?.short.filter(({ skill }) => fromWeapon.has(skill)) ?? [];
+  const searched = catalog.weapons.get(answer?.query.weaponId ?? "");
+  const lackingNames = new Intl.ListFormat("en").format(
+    lacking.map(({ skill }) => catalog.skills.get(skill)?.name ?? ""),
   );
   const equipped = keyOf(build);
   // A set found a beat ago, for another weapon or other locks, keeps what is in hand now: its
@@ -291,6 +304,15 @@ export function SetSearch({ catalog, build, onUse }: SetSearchProps) {
                   `Not counting ${leftOut} ${leftOut === 1 ? "piece" : "pieces"} of monsters not yet slain. `}
                 Choosing a set replaces the current one{locks > 0 && ", except what is locked"}.
               </p>
+              {lacking.length > 0 && (
+                <p className="px-4 pb-3 text-sm">
+                  {lackingNames} {lacking.length === 1 ? "comes" : "come"} only from a weapon and
+                  its jewels.{" "}
+                  {searched
+                    ? `${searched.name} can’t reach every weapon skill you want at once, so the next sets may trade one for another.`
+                    : "Choose a weapon to search with its slots."}
+                </p>
+              )}
               {/* dimmed while they are the old answer; back at once when the new one lands */}
               <ol
                 aria-labelledby="sets-title"

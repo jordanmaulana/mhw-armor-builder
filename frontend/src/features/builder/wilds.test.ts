@@ -3,7 +3,7 @@
 // never both. Run by `pnpm test` with node, like the others.
 import { computeTotals, describeWeapon } from "./totals.ts";
 import type { Armor, Build, Catalog, Decoration, SetBonus, Skill, Weapon } from "./types.ts";
-import { fillWeapon, recommendWilds } from "./wilds-search.ts";
+import { fillWeapons, recommendWilds, weaponOnly } from "./wilds-search.ts";
 
 function check(what: string, actual: unknown, expected: unknown) {
   const [a, e] = [JSON.stringify(actual), JSON.stringify(expected)];
@@ -153,18 +153,60 @@ check(
 // the weapon's slots get weapon jewels, the best for the list: attack in the 3, crit in the 2
 check(
   "the weapon is filled with weapon jewels only",
-  fillWeapon([{ skill: "crit", level: 2 }, { skill: "we", level: 3 }, { skill: "attack", level: 5 }], catalog, "blade"),
-  { weaponId: "blade", decoIds: ["attack-3", "crit-2", "attack-1"] },
+  fillWeapons([{ skill: "crit", level: 2 }, { skill: "we", level: 3 }, { skill: "attack", level: 5 }], catalog, "blade"),
+  [{ weaponId: "blade", decoIds: ["attack-3", "crit-2", "attack-1"] }],
 );
 check(
   "a locked weapon keeps its jewels, and a jewel takes the smallest slot it fits",
-  fillWeapon([{ skill: "crit", level: 2 }], catalog, "blade", {
+  fillWeapons([{ skill: "crit", level: 2 }], catalog, "blade", {
     weaponId: "blade",
     decoIds: [null, null, "attack-1"],
   }),
-  { weaponId: "blade", decoIds: [null, "crit-2", "attack-1"] },
+  [{ weaponId: "blade", decoIds: [null, "crit-2", "attack-1"] }],
 );
-check("no weapon, nothing to fill", fillWeapon([{ skill: "crit", level: 2 }], catalog, null), null);
+check("no weapon, nothing to fill", fillWeapons([{ skill: "crit", level: 2 }], catalog, null), []);
+
+// More weapon skills than the slots hold: Guard 3, Guard Up 3, Offensive Guard 3 and Critical Eye
+// 5 on a lance with three level 3 slots and no skill of its own. Order alone leaves Critical Eye
+// at 0, so the trade that gives up one level of Guard for three of it has to be offered too.
+const pair = (id: string, main: string) => ({
+  ...jewel(id, "weapon", 3, main, 3),
+  skills: [{ skill: main, level: 3 }, { skill: "guard", level: 1 }],
+});
+const crowded: Catalog = {
+  ...catalog,
+  skills: byId([skill("guard", 3), skill("up", 3), skill("offensive", 3), skill("eye", 5)]),
+  decorations: byId([
+    jewel("guard-3", "weapon", 3, "guard", 3),
+    jewel("guard-1", "weapon", 1, "guard"),
+    pair("up-guard", "up"),
+    pair("offensive-guard", "offensive"),
+    jewel("eye-3", "weapon", 3, "eye", 3),
+  ]),
+  armors: byId([armor("helm", "head"), armor("mail", "chest")]),
+  weapons: byId([{ ...blade, slots: [3, 3, 3], skills: [] }]),
+};
+const four = [
+  { skill: "guard", level: 3 },
+  { skill: "up", level: 3 },
+  { skill: "offensive", level: 3 },
+  { skill: "eye", level: 5 },
+];
+const levels = (set: Build) => {
+  const { skills } = computeTotals(set, crowded);
+  return four.map(({ skill }) => skills.find((total) => total.skill.id === skill)?.level ?? 0);
+};
+const offered = recommendWilds(four, crowded, 10, "blade").map(levels);
+check("the list's order decides the first set", offered[0], [3, 3, 3, 0]);
+check("the trade that reaches the most levels is next", offered[1], [2, 3, 3, 3]);
+check("a few trades and no more", offered.length, 4);
+check(
+  "no set offered is beaten on every skill by another",
+  offered.some((a, i) => offered.some((b, j) => i !== j && b.every((p, k) => p >= a[k]))),
+  false,
+);
+check("the limit holds", recommendWilds(four, crowded, 2, "blade").length, 2);
+check("skills only the weapon brings", [...weaponOnly(catalog)].sort(), ["attack", "crit"]);
 
 const [first] = recommendWilds(
   [{ skill: "we", level: 3 }, { skill: "crit", level: 2 }],
